@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33110.190
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DSA Activity 2.4", "DSA Activity 2.4\DSA Activity 2.4.csproj", "{4034D5D7-3DF8-4717-BBFC-EFC07403A51D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4034D5D7-3DF8-4717-BBFC-EFC07403A51D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4034D5D7-3DF8-4717-BBFC-EFC07403A51D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4034D5D7-3DF8-4717-BBFC-EFC07403A51D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4034D5D7-3DF8-4717-BBFC-EFC07403A51D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {702B2027-EEBD-4BDC-B8FA-414F580C1C5F}
+	EndGlobalSection
+EndGlobal
